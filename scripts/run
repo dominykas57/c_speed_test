@@ -1,0 +1,6 @@
+cd build
+rm -rf ./*
+cmake -S .. -B .
+cmake --build .
+cd ../
+./build/src/c_speed_test
